@@ -5,7 +5,6 @@ export const portfolio = {
   email: 'vishalmagar317@gmail.com',
   phone: '+91-9921924228',
   resume: 'https://drive.google.com/file/d/1D3-TuNmFTAETWKS5QoIwCn80vxbe0QpT/view?usp=sharing',
-  // Add the verified profile URLs when available.
   github: 'https://github.com/vishumagar11',
   linkedin: 'https://www.linkedin.com/in/vishal-magar/',
   focus: ['Python', 'FastAPI', 'AWS', 'React', 'Redis'],

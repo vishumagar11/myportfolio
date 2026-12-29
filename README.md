@@ -30,12 +30,3 @@ For Vercel, import the repository, select the Vite preset, set the build command
 
 For Netlify, import the repository with build command `npm run build` and publish directory `dist`. Both hosts can deploy the static site without additional services.
 
-## Update content
-
-Edit `src/data/portfolioData.js` to update experience, skills, contact details and metrics. Add the verified GitHub and LinkedIn profile URLs to `github` and `linkedin`. Review repository READMEs before adding featured projects to `projects` using the following shape
-
-```js
-{ name: 'Repository name', description: 'Verified description', stack: ['Verified technology'], repository: 'https://github.com/…', demo: '' }
-```
-
-Leave `demo` empty when there is no live demo. Profile links and project cards appear automatically when populated. The resume button opens the supplied Google Drive link. Confirm its sharing permissions before publishing.
